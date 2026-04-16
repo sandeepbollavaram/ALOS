@@ -404,14 +404,38 @@ pip install faster-whisper sounddevice soundfile
 
 ## Contributing
 
-ALOS is open source. Contributions are welcome from the community!
+ALOS is **open to contributions** from developers, researchers, and enthusiasts worldwide!
+
+Whether you want to add a new skill, improve a handler, build a connector, or fix a bug — all PRs are welcome.
+
+### How to contribute
 
 1. Fork the repo
 2. Create a feature branch: `git checkout -b feature/my-feature`
-3. Make your changes and run tests: `python -m pytest tests/ -q`
-4. Push and open a Pull Request
+3. Make your changes and run the tests: `python -m pytest tests/ -q`
+4. Push and open a Pull Request with a clear description
 
-Please keep PRs focused — one feature or fix per PR.
+### Good first issues
+
+- Add a new built-in skill (e.g., Calendar, Notes, Clipboard)
+- Improve intent detection accuracy
+- Add a new MCP server connector
+- Write more tests
+- Improve ESP32 firmware features
+- Add Linux / macOS compatibility fixes
+
+### Contribution ideas
+
+- **Connectors** — Gmail, Google Calendar, Slack, Notion integrations as Skills
+- **New handlers** — Finance tracker, News reader, Weather
+- **UI improvements** — Themes, animations, accessibility
+- **Model support** — Add support for custom model backends
+
+---
+
+## Roadmap
+
+See [FUTURE_PLAN.md](FUTURE_PLAN.md) for the full vision — including plans to build a **custom ALOS language model** to replace Ollama entirely.
 
 ---
 
@@ -423,6 +447,13 @@ MIT License — see [LICENSE](LICENSE) file.
 
 ## Developer
 
-**Sandy Bollavram** — [GitHub](https://github.com/sandy001-kki)
+**Sandeep Kumar Bollavaram**
 
-Built with ❤ using Python, PyQt6, and Ollama.
+B.Tech Computer Science & Engineering · SCSVMV University, Kanchipuram (Batch 2028)  
+Building at the intersection of AI, robotics, and the web.
+
+- Portfolio: [sandeepkumarbollavaram.in](https://sandeepkumarbollavaram.in)
+- GitHub: [github.com/sandy001-kki](https://github.com/sandy001-kki)
+- LinkedIn: [linkedin.com/in/sandeepbollavaram](https://linkedin.com/in/sandeepbollavaram)
+
+*Open to internships, research collaborations, and project partnerships.*

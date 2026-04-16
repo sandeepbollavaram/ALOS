@@ -1,0 +1,37 @@
+# ============================================================
+# ALOS — Python Dependencies
+# Install with:  pip install -r requirements.txt
+# ============================================================
+
+# ── AI Engine (local LLM via Ollama) ────────────────────────
+requests>=2.31.0
+
+# ── Speech-to-Text (Whisper — 100% local) ───────────────────
+openai-whisper>=20231117
+sounddevice>=0.4.6
+soundfile>=0.12.1
+numpy>=1.24.0
+
+# ── Text-to-Speech (offline) ────────────────────────────────
+pyttsx3>=2.90
+
+# ── GUI (Phase 1 Week 6) ─────────────────────────────────────
+PyQt6>=6.6.0
+
+# ── Screen Monitor (Phase 1 Week 7) ─────────────────────────
+mss>=9.0.1
+pytesseract>=0.3.10
+Pillow>=10.0.0
+
+# ── Hardware Bridge (Phase 1 Week 8) ────────────────────────
+websockets>=12.0
+
+# ── Emotion Engine — Uncomment in Phase 3 ───────────────────
+# transformers>=4.35.0
+# torch>=2.1.0
+
+# ── Vector Memory — Uncomment in Phase 3 ────────────────────
+# faiss-cpu>=1.7.4
+
+# ── System Automation — Uncomment in Phase 4 ────────────────
+# pyautogui>=0.9.54

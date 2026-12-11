@@ -72,7 +72,7 @@ class _SkillCard(QFrame):
         if tools:
             tools_lbl = QLabel(
                 "Tools: " + "  ·  ".join(
-                    f"<span style='color:{P[\"cyan_dim\"]}'>{t.name}</span>"
+                    f"<span style='color:{P['cyan_dim']}'>{t.name}</span>"
                     for t in tools
                 )
             )

@@ -78,11 +78,11 @@ class _ServerCard(QFrame):
         tools = getattr(self.srv, "_tools", [])
         if tools:
             t_names = "  ·  ".join(
-                f"<span style='color:{P[\"cyan_dim\"]}'>{t.get('name','?')}</span>"
+                f"<span style='color:{P['cyan_dim']}'>{t.get('name','?')}</span>"
                 for t in tools[:8]
             )
             if len(tools) > 8:
-                t_names += f"  <span style='color:{P[\"text_dim\"]}'>+{len(tools)-8} more</span>"
+                t_names += f"  <span style='color:{P['text_dim']}'>+{len(tools)-8} more</span>"
             tools_lbl = QLabel(f"Tools ({len(tools)}): " + t_names)
             tools_lbl.setStyleSheet(f"color: {P['text_muted']}; font-size: 10px;")
             tools_lbl.setTextFormat(Qt.TextFormat.RichText)
